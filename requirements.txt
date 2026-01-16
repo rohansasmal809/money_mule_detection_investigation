@@ -1,0 +1,14 @@
+# Python dependencies for generated agent network
+# Auto-generated - feel free to modify
+
+# Core LangChain and LLM dependencies
+langchain-anthropic>=0.3.0
+langchain-core>=0.3.21
+langchain-google-genai>=2.0.5
+langchain-openai>=0.2.8
+langchain>=0.3.7
+pydantic-settings>=2.6.0
+pydantic>=2.10.0
+python-dotenv>=1.0.0
+
+# Additional dependencies
